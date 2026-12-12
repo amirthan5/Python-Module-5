@@ -24,6 +24,31 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
    - Display the results of the three operations.
 
 ## 💻 Program 
-Add code here
-## Output Example
 
+```
+#Arithmetic Operations Using Multiple Inheritance in Python
+class Calculation1:
+    def Summation(self, a, b):
+        return a + b
+class Calculation2:
+    def Subtraction(self, a, b):
+        return a - b
+class Derived(Calculation1, Calculation2):
+    def Division(self, a, b):
+        return a / b
+num1 = float(input())
+num2 = float(input())
+calc = Derived()
+add_result = calc.Summation(num1, num2)
+sub_result = calc.Subtraction(num1, num2)
+div_result = calc.Division(num1, num2)
+print("Summation:", add_result)
+print("Subtraction:", sub_result)
+print("Division:", div_result)
+```
+
+## Output Example
+<img width="1236" height="207" alt="image" src="https://github.com/user-attachments/assets/fa6a9ff4-6474-44d8-a7d3-53ac4620734e" />
+
+## Result
+A Python program that demonstrates **multiple inheritance** by performing basic arithmetic operations — Addition, Subtraction, and Division — using three classes is written successfully.
